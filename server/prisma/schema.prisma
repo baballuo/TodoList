@@ -1,0 +1,24 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model CalendarEvent {
+  id          Int       @id @default(autoincrement())
+  title       String
+  description String?
+  start       DateTime
+  end         DateTime?
+  allDay      Boolean   @default(false)
+  color       String?
+  status      String    @default("TODO")
+  priority    String    @default("MEDIUM")
+  location    String?
+  repeatRule  String?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+}

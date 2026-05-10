@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+/* FullCalendar 样式修复 */
+.fc {
+  --fc-border-color: #e5e7eb;
+  --fc-today-bg-color: #eff6ff;
+  --fc-page-bg-color: transparent;
+  --fc-neutral-bg-color: #f9fafb;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.fc .fc-button-primary {
+  background-color: #3b82f6;
+  border-color: #3b82f6;
+}
+
+.fc .fc-button-primary:hover {
+  background-color: #2563eb;
+  border-color: #2563eb;
+}
+
+.fc .fc-button-primary:not(:disabled).fc-button-active,
+.fc .fc-button-primary:not(:disabled):active {
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+}
+
+.fc .fc-button-primary:disabled {
+  background-color: #93c5fd;
+  border-color: #93c5fd;
+}
+
+.fc .fc-daygrid-day-number,
+.fc .fc-col-header-cell-cushion {
+  color: #374151;
+}
+
+.fc .fc-event {
+  cursor: grab;
+  border-radius: 4px;
+  padding: 1px 4px;
+}
+
+.fc .fc-event-dragging {
+  cursor: grabbing;
+}
+
+.fc .fc-timegrid-slot {
+  height: 2.5em;
+}
+
+.fc td, .fc th {
+  border-style: solid;
+  border-width: 1px;
+  border-color: var(--fc-border-color);
+}
+
+.fc .fc-daygrid-day-frame {
+  min-height: 100%;
+}
